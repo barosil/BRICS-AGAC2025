@@ -1,0 +1,10 @@
+version: 1
+site:
+  domains:
+    - lbarosi.curve.space
+  options:
+    routes:
+      - path: /
+        source: .
+        type: static
+        html: index.html

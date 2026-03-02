@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Scientist Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="reveal">
+
+        <div class="slides">
+
+
+            <!-- -------------------------->
+            <!-- SLIDE 1: TÍTULO INICIAL -->
+            <!-- -------------------------->
+            <!-- SLIDE 1: TÍTULO INICIAL -->
+            <section data-background-image="assets/backgrounds/kunlun.png" data-background-opacity="0.3">
+                <div class="slide-intro">
+                    <div class="intro-title">
+                        <h1>Kunlun</h1>
+                        <h2>Journey to the West</h2>
+                    </div>
+                </div>
+            </section>
+
+            <!--                     
+            <section data-background-image="assets/backgrounds/kunlun.png" data-background-opacity="0.3">
+                <div class="slide-intro">
+                    <div class="intro-title">
+                        <h1>Kunlun</h1>
+                        <h2> Journey to the West </h2>
+                    </div>
+                </div>
+            </section> -->
+
+
+            <!-- -------------------------->
+            <!-- SLIDE 2: COM SIDEBAR -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background.png" data-background-opacity="0.3">
+                <div class="slide-with-sidebar">
+                    <div class="sidebar">
+                        <img src="assets/BINGO_LOGO.png" width="400" style="border-radius:10px;">
+
+                        <img src="assets/eu.png" width="400" style="border-radius:10px;">
+
+                        <div class="sidebar-info">
+                            <h3>Luciano Barosi</h3>
+                            <p>UAF / UFCG</p>
+                            <p>BINGO Collaboration</p>
+                        </div>
+                    </div>
+                    <div class="main-content">
+                        <div class="fragment floating-cards-container" id="floatingCard1">
+                            <div class="floating-card">
+                                Software Development for BINGO
+                            </div>
+                        </div>
+                        <div class="fragment floating-cards-container">
+                            <div class="floating-card">
+                                💡 I believe BINGO goals will only be met through Software
+                                Development
+                            </div>
+                        </div>
+                        <div class="fragment info-box">
+                            <h2>An invitation</h2>
+                            <p>and a dialogue with Dr. Jiajun Zhang's talk tomorrow.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 3: TAKE HOME -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background.png" data-background-opacity="0.3">
+                <div class="takehome-container">
+                    <div class="takehome-title">
+                        Take Home Messages
+                    </div>
+                    <div class="floating-cards-container" id="floatingCard2">
+                        <div class="floating-card">💡 Coding is different from software development</div>
+                        <div class="floating-card">🔬 Software Development pays handsomely its efforts</div>
+                        <div class="floating-card">⚡ Tools automate the boring stuff</div>
+                        <div class="floating-card">🎯 Software Development may be fun</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 4: Goals -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background.png" data-background-opacity="0.3">
+                <div class="takehome-container">
+                    <div class="takehome-title">
+                        BINGO (data) Goals
+                    </div>
+                    <div class="floating-cards-container" id="floatingCards3">
+                        <div class="floating-card">Deterministic, fully reproducible installation of code.</div>
+                        <div class="floating-card">Parameters, configurations and 3rd party data as code.</div>
+                        <div class="floating-card">Sharing of code for every plot in published papers.</div>
+                        <div class="floating-card">Development of in house code for all critical tasks.</div>
+                        <div class="floating-card">Development of code for general use in radioastronomy community.
+                        </div>
+                        <div class="floating-card">Ensure an easier life for future students.</div>
+                        <div class="floating-card">Foster educational projects.</div>
+                        <div class="floating-card">Data portal, reproducible data and results and visualizations.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 5: SCIENTIST CODE  -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background_2.png" data-background-opacity="0.5">
+                <div class="sixcol">
+                    <div class="left-solid" id="leftImages">
+                        <img src="assets/ninho_01.png" , width="300">
+                        <img src="assets/ninho_02.png" , width="300">
+                        <img src="assets/ninho_03.png" , width="300">
+                    </div>
+
+                    <div class="right-area">
+                        <div class="center-title">
+                            <div class="title-darkred">
+                                Scientist Code
+                            </div>
+                        </div>
+
+                        <div class="cards-row" id="greenCards">
+                            <div class="card-green"><span class="icon">✔</span> Fast deployment</div>
+                            <div class="card-green"><span class="icon">✔</span> Exploratory</div>
+                            <div class="card-green"><span class="icon">✔</span> Strong knowledge of the domain</div>
+                            <div class="card-green"><span class="icon">✔</span> good prototyping</div>
+                            <div class="card-green"><span class="icon">✔</span> imediate results</div>
+                        </div>
+
+                        <div class="cards-row" id="redCards">
+                            <div class="card-red"><span class="icon">❌</span> No architecture</div>
+                            <div class="card-red"><span class="icon">❌</span> No tests</div>
+                            <div class="card-red"><span class="icon">❌</span> Not reproducible</div>
+                            <div class="card-red"><span class="icon">❌</span> Hard to maintain</div>
+                            <div class="card-red"><span class="icon">❌</span> Scales oddly</div>
+                            <div class="card-red"><span class="icon">❌</span> Spaguetti code</div>
+                            <div class="card-red"><span class="icon">❌</span> Stateful</div>
+                            <div class="card-red"><span class="icon">❌</span> long functions</div>
+                            <div class="card-red"><span class="icon">❌</span> convoluted logic</div>
+                            <div class="card-red"><span class="icon">❌</span> arguments and configs mishandled</div>
+                            <div class="card-red"><span class="icon">❌</span> Non uniform naming conventions </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 5: SCIENTIST CODE  -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background_2.png" data-background-opacity="0.5">
+                <div class="sixcol">
+                    <div class="left-solid" id="leftImages2">
+                        <img src="assets/bee.png" , width="300">
+                        <img src="assets/castor.png" , width="300">
+                        <img src="assets/fungos.png" , width="300">
+                    </div>
+
+                    <div class="right-area">
+                        <div class="center-title">
+                            <div class="title-darkred">
+                                Software Development
+                            </div>
+                        </div>
+
+                        <div class="cards-row" id="greenCards2">
+                            <div class="card-green"><span class="icon">✔</span> Reproducible</div>
+                            <div class="card-green"><span class="icon">✔</span> Reliable</div>
+                            <div class="card-green"><span class="icon">✔</span> Easy to read</div>
+                            <div class="card-green"><span class="icon">✔</span> easy to use</div>
+                            <div class="card-green"><span class="icon">✔</span> easy to share</div>
+                        </div>
+
+                        <div class="cards-row" id="redCards2">
+                            <div class="card-red"><span class="icon">❌</span> Not immediate</div>
+                            <div class="card-red"><span class="icon">❌</span> No tests</div>
+                            <div class="card-red"><span class="icon">❌</span> Takes effort</div>
+                            <div class="card-red"><span class="icon">❌</span> Cannonball to kill a fly</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- -------------------------->
+            <!-- SLIDE 6: TAG CLOUD -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background_2.png" data-background-opacity="0.3">
+                <div class="tagcloud-container">
+                    <div class="content-title">
+                        Software Development
+                    </div>
+                    <div class="tagcloud" id="tagcloud"></div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 7: DDD -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/background_2.png" data-background-opacity="0.3">
+                <div class="content-title">
+                    Domain Driven Design for Scientists
+                </div>
+                <blockquote>
+                    "Domain is all about the <emph>business</emph> model, which, in our case, is the science. Modelling
+                    the
+                    domain is understanding
+                    the science and its processes, and translating that into code. The better we understand the domain,
+                    the
+                    better we can model it in code, and the better the software will be at fulfilling its
+                    requirement."
+                </blockquote>
+                <blockquote>
+                    Creating interfaces for portions of our application that may change is a way to encapsulate change.
+                    We can
+                    create a new
+                    implementations or add more features around an existing implementation as needed with strategic use
+                    of
+                    interfaces.
+                </blockquote>
+                <center-title>
+                    <img src="assets/monkey_02.png" width="300" style="float: right;">
+                </center-title>
+
+
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 8 iFRAME    -->
+            <!-- -------------------------->
+
+            <section>
+                <iframe src="assets/radioastronomy_model.html" style="width:100vw; height:100vh; border:0;"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+
+            <!-- -------------------------->
+            <!-- SLIDE 9: Domain -->
+            <!-- -------------------------->
+            <section data-background-image="assets/8immortals_01.png">
+                <div class="main-content">
+                    <div class="content-title">
+                        Hexagon Architecture
+                    </div>
+                    <div style="align-self: center;">
+                        <img src="assets/HEXAGON.png" width="1000">
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 10: Tech Stack -->
+            <!-- -------------------------->
+            <section data-background-image="assets/8immortals_01.png" data-background-opacity="0.2">
+                <div class="main-content">
+                    <div class="content-title">
+                        Technology Stack
+                    </div>
+                    <div style="align-self: center;">
+                        <img src="assets/techstack.png" width="1500">
+                    </div>
+                    <div style="align-self: center;">
+                        <img src="assets/techstack.svg" width="1500">
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 11: Current Model -->
+            <!-- -------------------------->
+            <section data-background-image="assets/8immortals_01.png" data-background-opacity="0.2">
+                <div class="main-content">
+                    <div class="content-title">
+                        Current Model
+                    </div>
+                    <div style="align-self: center;">
+                        <img src="assets/satellite_domain.png" width="700">
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 12: Results -->
+            <!-- -------------------------->
+            <section data-background-image="assets/8immortals_01.png" data-background-opacity="0.3">
+                <div class="main-content">
+                    <div class="content-title">
+                        Results
+                    </div>
+                </div>
+                <div class="r-stack">
+                    <img class="fragment" src="assets/03_spectrum_03.png" width="1800" />
+                    <div class="fragment">
+                        <div class="content-title">
+                            from 1 hour to 2 minutes!
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- -------------------------->
+            <!-- SLIDE 13: Closing Remarks -->
+            <!-- -------------------------->
+            <section data-background-image="assets/backgrounds/kunlun.png">
+                <div class="main-content">
+                    <div class="content-title">
+                        Closing Remarks
+                    </div>
+
+                </div>
+                <blockquote>
+                    <div class="fragment">"
+                        <div class="content-title" style="margin-top: 20%;">
+                            "This journey cannot be done alone, luckly we are in a dynamic Collaboration."
+                        </div>
+                    </div>
+                </blockquote>
+            </section>
+
+
+            <!-- -------------------------->
+            <!-- reveal.js -->
+            <!-- -------------------------->
+            <script src=" https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+            <script>
+                Reveal.initialize({
+                    hash: true,
+                    transition: 'slide',
+                    autoSlide: 0,
+                    controls: true,
+                    progress: true,
+                    center: true,
+                    width: 1920,
+                    height: 1080,
+
+                    preloadFrames: true,
+                });
+
+                Reveal.addEventListener('slidechanged', function (event) {
+                    Reveal.nextFragment();
+                });
+
+                // SLIDE 1 -> SLIDE 2 (automático após 3s)
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 0) {
+                        setTimeout(() => {
+                            Reveal.nextFragment();
+                        }, 1000);
+                    }
+                });
+
+                // SLIDE 2 -> SLIDE 3 (automático após 5s)
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 1) {
+                        setTimeout(() => {
+                            Reveal.nextFragment();
+                        }, 2000);
+                    }
+                });
+
+
+                // SLIDE 3: Animação dos cards flutuantes
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 1) {
+                        const cards = document.querySelectorAll('.floating-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 1000);
+                        });
+
+
+                    }
+                });
+
+                // SLIDE 3: Animação dos cards flutuantes
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 2) {
+                        const cards = document.querySelectorAll('.floating-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 1000);
+                        });
+
+
+                    }
+                });
+
+
+                // SLIDE 3: Animação dos cards flutuantes
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 3) {
+                        const cards = document.querySelectorAll('.floating-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 1000);
+                        });
+
+
+                    }
+                });
+
+
+
+                // SLIDE : Animação das imagens e cards
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 4) {
+                        const leftImages = document.getElementById('leftImages');
+                        const greenCards = document.getElementById('greenCards');
+                        const redCards = document.getElementById('redCards');
+
+                        // Mostra as imagens primeiro
+                        leftImages.classList.add('show');
+
+                        // Depois mostra os cards verdes
+                        setTimeout(() => {
+                            greenCards.classList.add('show');
+                        }, 1000);
+
+                        // Por fim, mostra os cards vermelhos
+                        setTimeout(() => {
+                            redCards.classList.add('show');
+                        }, 2500);
+                    }
+                });
+
+
+                // SLIDE : Animação das imagens e cards
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 5) {
+                        const leftImages = document.getElementById('leftImages2');
+                        const greenCards = document.getElementById('greenCards2');
+                        const redCards = document.getElementById('redCards2');
+
+                        // Mostra as imagens primeiro
+                        leftImages.classList.add('show');
+
+                        // Depois mostra os cards verdes
+                        setTimeout(() => {
+                            greenCards.classList.add('show');
+                        }, 1000);
+
+                        // Por fim, mostra os cards vermelhos
+                        setTimeout(() => {
+                            redCards.classList.add('show');
+                        }, 2500);
+                    }
+                });
+
+                // SLIDE 5: Tag Cloud
+                const buzzwords = [
+                    { text: 'Agile', size: 'xl', color: '1' },
+                    { text: 'DevOps', size: 'xl', color: '2' },
+                    { text: 'CI/CD', size: 'lg', color: '3' },
+                    { text: 'Microservices', size: 'lg', color: '4' },
+                    { text: 'Docker', size: 'lg', color: '5' },
+                    { text: 'Kubernetes', size: 'md', color: '6' },
+                    { text: 'TDD', size: 'md', color: '7' },
+                    { text: 'Clean Code', size: 'lg', color: '1' },
+                    { text: 'SOLID', size: 'md', color: '2' },
+                    { text: 'API REST', size: 'md', color: '3' },
+                    { text: 'Git', size: 'lg', color: '4' },
+                    { text: 'Scrum', size: 'md', color: '5' },
+                    { text: 'Cloud', size: 'xl', color: '6' },
+                    { text: 'Refactoring', size: 'sm', color: '7' },
+                    { text: 'DRY', size: 'sm', color: '1' },
+                    { text: 'KISS', size: 'sm', color: '2' },
+                    { text: 'Code Review', size: 'md', color: '3' },
+                    { text: 'Sprint', size: 'sm', color: '4' },
+                    { text: 'Deployment', size: 'md', color: '5' },
+                    { text: 'Continuous Integration', size: 'sm', color: '6' },
+                    { text: 'Pair Programming', size: 'sm', color: '7' },
+                    { text: 'Architecture', size: 'lg', color: '1' },
+                    { text: 'Scalability', size: 'md', color: '2' },
+                    { text: 'Performance', size: 'md', color: '3' },
+                    { text: 'Security', size: 'lg', color: '4' },
+                ];
+
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 6) {
+                        const tagcloudContainer = document.getElementById('tagcloud');
+                        tagcloudContainer.innerHTML = '';
+
+                        // Posiciona as tags de forma espalhada
+                        buzzwords.forEach((word, index) => {
+                            const tag = document.createElement('div');
+                            tag.className = `tag size-${word.size} color-${word.color}`;
+                            tag.textContent = word.text;
+
+                            // Posicionamento aleatório mas organizado
+                            const angle = (index / buzzwords.length) * Math.PI * 2;
+                            const radius = 150 + Math.random() * 150;
+                            const x = Math.cos(angle) * radius + 500;
+                            const y = Math.sin(angle) * radius + 250;
+
+                            tag.style.left = `${x}px`;
+                            tag.style.top = `${y}px`;
+
+                            tagcloudContainer.appendChild(tag);
+
+                            // Anima a entrada
+                            setTimeout(() => {
+                                tag.classList.add('show');
+                                // Adiciona flutuação após aparecer
+                                setTimeout(() => {
+                                    tag.classList.add('floating');
+                                    tag.style.animationDelay = `${Math.random() * 2}s`;
+                                }, 200);
+                            }, index * 80);
+                        });
+                    }
+                });
+
+                // SLIDE 11 
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 12) {
+                        setTimeout(() => {
+                            Reveal.nextFragment();
+                        }, 2000);
+                    }
+                });
+
+                // SLIDE 11 
+                Reveal.on('slidechanged', (event) => {
+                    if (event.indexh === 13) {
+                        setTimeout(() => {
+                            Reveal.nextFragment();
+                        }, 2000);
+                    }
+                });
+            </script>
+</body>
+
+</html>
